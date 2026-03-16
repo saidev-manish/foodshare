@@ -46,8 +46,14 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-background/10 mt-8 pt-8 text-center text-sm text-background/40">
+        <div className="border-t border-background/10 mt-8 pt-8 text-center text-sm text-background/40 space-y-2">
           <p>© {new Date().getFullYear()} FoodShare Rescue. All rights reserved. Built with ❤️ to fight food waste.</p>
+          <p className="text-background/50">
+            Done by Team <span className="font-semibold text-background/70">Save&amp;Serve</span>
+            {' '}·{' '}L.Akshay (24R01A66F7)
+            {' '}·{' '}M.Dileep Reddy (24R01A66F8)
+            {' '}·{' '}M.Prabhu Raj (24R01A66F9)
+          </p>
         </div>
       </div>
     </footer>
